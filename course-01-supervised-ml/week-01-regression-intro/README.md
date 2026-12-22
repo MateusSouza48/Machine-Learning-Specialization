@@ -27,10 +27,10 @@ In the 1950s, Samuel wrote a checkers-playing program even though he was not a s
 ML grew out of Artificial Intelligence (AI) because while engineers can easily write explicit rules for simple tasks (such as finding the shortest path from point A to B in a GPS), we do not know how to write explicit step-by-step programs for complex real-world problems.
 
 Common consumer and industrial applications highlighted in Week 1 include:
-* **Consumer Tech:** Web search, speech recognition (e.g., voice queries like *"show me Indian restaurants near me"*), and email spam filtering (flagging messages like *"Congratulations! You've won a million dollars"*)
-* **Climate & Energy:** Optimizing wind turbine power generation
-* **Healthcare:** Assisting doctors with accurate diagnoses and analyzing medical X-rays
-* **Manufacturing:** Computer vision systems inspecting products coming off assembly lines for scratches, dents, or defects (e.g., Landing AI visual inspection)
+- **Consumer Tech:** Web search, speech recognition (e.g., voice queries like *"show me Indian restaurants near me"*), and email spam filtering (flagging messages like *"Congratulations! You've won a million dollars"*)
+- **Climate & Energy:** Optimizing wind turbine power generation
+- **Healthcare:** Assisting doctors with accurate diagnoses and analyzing medical X-rays
+- **Manufacturing:** Computer vision systems inspecting products coming off assembly lines for scratches, dents, or defects (e.g., Landing AI visual inspection)
 
 ### Specialization Structure and Engineering Focus
 The Machine Learning Specialization spans three courses and emphasizes both **state-of-the-art algorithms** and **practical engineering best practices**—knowing how to apply ML tools effectively rather than just owning the tools, avoiding the common pitfall of teams spending months pursuing the wrong approach.
@@ -62,11 +62,11 @@ Supervised learning algorithms learn an input-to-output mapping ($`x \to y`$) fr
 
 #### Two Major Subtypes of Supervised Learning
 1. **Regression:** Predicts a continuous number from **infinitely many possible outputs**.
-   * *Examples:* Predicting house prices (e.g., 220,000 USD), or outputting arbitrary real values such as $`1.5`$ or $`-33.2`$.
-   * Models can fit straight lines, curves, or more complex functions to the data.
+   - *Examples:* Predicting house prices (e.g., 220,000 USD), or outputting arbitrary real values such as $`1.5`$ or $`-33.2`$.
+   - Models can fit straight lines, curves, or more complex functions to the data.
 2. **Classification:** Predicts a **category (class)** from a **small, finite, discrete set** of possible outputs.
-   * *Examples:* Image recognition (cat vs. dog — 2 classes), breast cancer diagnosis (benign `O` vs. malignant `X` using features like tumor size, patient age, clump thickness, cell size uniformity, and cell shape uniformity), diagnosing 1 of 10 medical conditions, or diabetes detection.
-   * Classification algorithms can take multiple input features and learn a **decision boundary** to separate categories.
+   - *Examples:* Image recognition (cat vs. dog — 2 classes), breast cancer diagnosis (benign `O` vs. malignant `X` using features like tumor size, patient age, clump thickness, cell size uniformity, and cell shape uniformity), diagnosing 1 of 10 medical conditions, or diabetes detection.
+   - Classification algorithms can take multiple input features and learn a **decision boundary** to separate categories.
 
 ---
 
@@ -75,9 +75,9 @@ In unsupervised learning, the dataset contains **only inputs $`x`$ and NO output
 
 #### Three Major Subtypes of Unsupervised Learning
 1. **Clustering:** Automatically groups similar unlabeled data points into clusters.
-   * *Google News:* Scans hundreds of thousands of daily articles and groups related stories sharing key terms (e.g., `"panda"`, `"twin"`, `"zoo"`) without humans pre-defining daily topics.
-   * *DNA Microarray / Genetic Data:* Rows represent genes and columns represent individuals; clustering discovers genetic groups automatically without predefined categories.
-   * *Market / Customer Segmentation:* Automatically discovers distinct customer groups (e.g., DeepLearning.AI grouping learners by motivation—career growth, staying updated on AI, etc.).
+   - *Google News:* Scans hundreds of thousands of daily articles and groups related stories sharing key terms (e.g., `"panda"`, `"twin"`, `"zoo"`) without humans pre-defining daily topics.
+   - *DNA Microarray / Genetic Data:* Rows represent genes and columns represent individuals; clustering discovers genetic groups automatically without predefined categories.
+   - *Market / Customer Segmentation:* Automatically discovers distinct customer groups (e.g., DeepLearning.AI grouping learners by motivation—career growth, staying updated on AI, etc.).
 2. **Anomaly Detection:** Identifies unusual events or outliers—widely used to detect fraudulent transactions in financial systems.
 3. **Dimensionality Reduction:** Compresses a large dataset into a much smaller representation while losing as little information as possible.
 
@@ -99,9 +99,9 @@ In unsupervised learning, the dataset contains **only inputs $`x`$ and NO output
 **Linear Regression** (specifically *univariate linear regression*, or linear regression with one input feature) fits a straight line to training data. It is one of the most widely used learning algorithms in the world, and its foundational concepts transfer directly to more advanced models later in the specialization.
 
 ### Running Example: Portland Housing Dataset
-* **Input feature ($`x`$):** House size in square feet (horizontal axis)
-* **Output target ($`y`$):** House price in thousands of dollars (vertical axis)
-* **Training Set:** The historical dataset of sold houses used to train the model (47 examples in the lecture dataset; simplified 2-point dataset `[(1.0, 300), (2.0, 500)]` in the coding labs). A client's unsold house is **not** part of the training set because its true sale price is unknown.
+- **Input feature ($`x`$):** House size in square feet (horizontal axis)
+- **Output target ($`y`$):** House price in thousands of dollars (vertical axis)
+- **Training Set:** The historical dataset of sold houses used to train the model (47 examples in the lecture dataset; simplified 2-point dataset `[(1.0, 300), (2.0, 500)]` in the coding labs). A client's unsold house is **not** part of the training set because its true sale price is unknown.
 
 ### Standard Machine Learning Notation
 | Symbol | Meaning | Notes / Python Equivalent |
@@ -123,18 +123,19 @@ In unsupervised learning, the dataset contains **only inputs $`x`$ and NO output
 ### Model Representation
 In linear regression with one variable, the model is a straight line:
 
-$$
-f_{w,b}(x) = wx + b
-$$
+$$f_{w,b}(x) = wx + b$$
 
-* **$w$ (weight / slope):** Controls the steepness of the line.
-* **$b$ (bias / y-intercept):** Controls where the line crosses the vertical axis. For example, if $`w = 0`$ and $`b = 1.5`$, then $`f(x) = 1.5`$ (a constant horizontal line).
+- **$`w`$ (weight / slope):** Controls the steepness of the line.
+- **$`b`$ (bias / y-intercept):** Controls where the line crosses the vertical axis. For example, if $`w = 0`$ and $`b = 1.5`$, then $`f(x) = 1.5`$ (a constant horizontal line).
 
 ### The Four Core Components of Linear Regression
 1. **Model:** $`f_{w,b}(x) = wx + b`$
 2. **Parameters:** $`w`$ and $`b`$
 3. **Cost Function:** $`J(w,b)`$ — evaluates how well the line fits the training set
 4. **Objective:** Find values of $`w`$ and $`b`$ that **minimize $`J(w,b)`$**
+
+#### Visual Intuition: Best-Fit Line & Residuals
+![Linear Regression Best-Fit Line](../images/01_linear_regression_fit.png)
 
 ---
 
@@ -143,29 +144,25 @@ $$
 ### Mathematical Definition (Squared Error Cost Function)
 To systematically determine how well a given choice of $`(w, b)`$ fits the training data, we measure the error between each prediction $`\hat{y}^{(i)} = f_{w,b}(x^{(i)})`$ and true target $`y^{(i)}`$, square it, average across all $`m`$ examples, and divide by $`2`$:
 
-$$
-J(w,b) = \frac{1}{2m} \sum_{i=1}^{m} \left(\hat{y}^{(i)} - y^{(i)}\right)^2 = \frac{1}{2m} \sum_{i=1}^{m} \left(f_{w,b}(x^{(i)}) - y^{(i)}\right)^2
-$$
+$$J(w,b) = \frac{1}{2m} \sum_{i=1}^{m} \left(\hat{y}^{(i)} - y^{(i)}\right)^2 = \frac{1}{2m} \sum_{i=1}^{m} \left(f_{w,b}(x^{(i)}) - y^{(i)}\right)^2$$
 
 *(In 0-indexed Python code, the summation runs from $`i = 0`$ to $`m - 1`$.)*
 
-* **Why square the errors?** It penalizes larger deviations heavily and ensures errors do not cancel out in sign; it also creates a smooth, bowl-shaped (convex) surface.
-* **Why divide by $`m`$?** Dividing by $`m`$ computes the *average* squared error so the cost does not automatically blow up simply because the dataset has more training examples.
-* **Why divide by $`2m`$ instead of $`m`$?** The factor of $`\frac{1}{2}`$ is a mathematical convention so that when taking derivatives for Gradient Descent, the exponent $`2`$ cancels out neatly. The optimal $`(w, b)`$ that minimizes $`J`$ is identical either way.
-* This **Squared Error Cost Function** (Mean Squared Error) is by far the most widely used cost function for linear regression and regression problems in general.
+- **Why square the errors?** It penalizes larger deviations heavily and ensures errors do not cancel out in sign; it also creates a smooth, bowl-shaped (convex) surface.
+- **Why divide by $`m`$?** Dividing by $`m`$ computes the *average* squared error so the cost does not automatically blow up simply because the dataset has more training examples.
+- **Why divide by $`2m`$ instead of $`m`$?** The factor of $`\frac{1}{2}`$ is a mathematical convention so that when taking derivatives for Gradient Descent, the exponent $`2`$ cancels out neatly. The optimal $`(w, b)`$ that minimizes $`J`$ is identical either way.
+- This **Squared Error Cost Function** (Mean Squared Error) is by far the most widely used cost function for linear regression and regression problems in general.
 
 ---
 
 ### Building Intuition: Simplified 1-Parameter Model ($`b = 0`$)
 Temporarily setting $`b = 0`$ simplifies the model to a line passing through the origin:
 
-$$
-f_w(x) = wx \quad \Longrightarrow \quad J(w) = \frac{1}{2m} \sum_{i=1}^{m} \left(wx^{(i)} - y^{(i)}\right)^2
-$$
+$$f_w(x) = wx \quad \Longrightarrow \quad J(w) = \frac{1}{2m} \sum_{i=1}^{m} \left(wx^{(i)} - y^{(i)}\right)^2$$
 
 Crucial distinction:
-* $`f_w(x)`$ is a function of the **input feature $`x`$** (for a fixed parameter $`w`$).
-* $`J(w)`$ is a function of the **parameter $`w`$** (measuring total fit quality across the dataset).
+- $`f_w(x)`$ is a function of the **input feature $`x`$** (for a fixed parameter $`w`$).
+- $`J(w)`$ is a function of the **parameter $`w`$** (measuring total fit quality across the dataset).
 
 #### Worked Example: Training Set $`\{(1,1),\; (2,2),\; (3,3)\}`$ with $`m = 3`$
 
@@ -184,14 +181,14 @@ Plotting $`J(w)`$ against $`w`$ produces a smooth **U-shaped parabola** ("soup b
 When both $`w`$ and $`b`$ vary simultaneously, $`J(w,b)`$ can be visualized in two equivalent ways:
 
 1. **3D Surface Plot:**
-   * Horizontal axes are $`w`$ and $`b`$; vertical height is $`J(w,b)`$.
-   * Forms a 3D **soup bowl** (or hammock) shape. Every point $`(w,b)`$ on the surface corresponds to a specific straight line $`f_{w,b}(x)`$, and its height represents how poor that fit is.
-   * When real-world training points do not all lie perfectly on a single straight line, the minimum cost at the bottom of the bowl is strictly greater than zero.
+   - Horizontal axes are $`w`$ and $`b`$; vertical height is $`J(w,b)`$.
+   - Forms a 3D **soup bowl** (or hammock) shape. Every point $`(w,b)`$ on the surface corresponds to a specific straight line $`f_{w,b}(x)`$, and its height represents how poor that fit is.
+   - When real-world training points do not all lie perfectly on a single straight line, the minimum cost at the bottom of the bowl is strictly greater than zero.
 
 2. **2D Contour Plot:**
-   * Represents the exact same 3D surface viewed from directly above, using horizontal "slices" of equal height (like a topographical map of Mount Fuji).
-   * Each **concentric oval (ellipse)** represents the set of all $`(w, b)`$ combinations that yield the **exact same cost value $`J(w,b)`$**.
-   * The **global minimum** lies at the center of the smallest innermost oval.
+   - Represents the exact same 3D surface viewed from directly above, using horizontal "slices" of equal height (like a topographical map of Mount Fuji).
+   - Each **concentric oval (ellipse)** represents the set of all $`(w, b)`$ combinations that yield the **exact same cost value $`J(w,b)`$**.
+   - The **global minimum** lies at the center of the smallest innermost oval.
 
 ### Convexity Property (Why Linear Regression Never Gets Stuck)
 Because the squared error cost function squares the residuals, $`J(w,b)`$ for linear regression is always a **convex function** (bowl-shaped). A convex function has **no separate local minima—only a single global minimum**. Consequently, Gradient Descent (with a proper learning rate) is guaranteed to converge to the global minimum regardless of where $`(w, b)`$ are initialized.
@@ -205,18 +202,13 @@ Manually reading contour plots does not scale to complex ML models. **Gradient D
 ### The Algorithm and Simultaneous Updates
 Start with initial guesses for $`w`$ and $`b`$ (commonly $`w = 0,\; b = 0`$), then **repeat until convergence**:
 
-$$
-\text{tmp\_w} = w - \alpha \frac{\partial}{\partial w} J(w,b)
-$$
-
-$$
-\text{tmp\_b} = b - \alpha \frac{\partial}{\partial b} J(w,b)
-$$
-
-$$
-w = \text{tmp\_w}, \quad b = \text{tmp\_b}
-$$
-
+```math
+\begin{aligned}
+\text{tmp\_w} &= w - \alpha \frac{\partial}{\partial w} J(w,b) \\
+\text{tmp\_b} &= b - \alpha \frac{\partial}{\partial b} J(w,b) \\
+w &= \text{tmp\_w}, \quad b = \text{tmp\_b}
+\end{aligned}
+```
 > **Simultaneous Update Rule:** Always compute **all** partial derivatives using the *current* values of $`w`$ and $`b`$ before overwriting either parameter. Updating $`w`$ first and then computing $`\frac{\partial J}{\partial b}`$ with the newly modified $`w`$ is an incorrect implementation.
 
 ### Partial Derivatives for Linear Regression
@@ -233,10 +225,13 @@ $$
 Notice that $`\frac{\partial J}{\partial b}`$ is identical to $`\frac{\partial J}{\partial w}`$ except without the trailing $`x^{(i)}`$ multiplier.
 
 ### Intuition: How Derivatives Guide Parameters Downhill
-* **Positive derivative** ($`\frac{\partial J}{\partial w} > 0`$, right side of the bowl): Subtracting $`\alpha \cdot (\text{positive})`$ **decreases $`w`$**, moving left toward the bottom.
-* **Negative derivative** ($`\frac{\partial J}{\partial w} < 0`$, left side of the bowl): Subtracting $`\alpha \cdot (\text{negative})`$ **increases $`w`$**, moving right toward the bottom.
-* **Quiver Plots:** Gradient arrows point *away* from the minimum (steepest ascent), with arrow length showing magnitude. Subtracting the scaled gradient moves $`(w, b)`$ downhill to reduce cost.
-* **Already at a local minimum:** The tangent slope is $`0`$, so $`\frac{\partial J}{\partial w} = 0`$, giving $`w = w - \alpha \cdot 0 = w`$. Further iterations leave $`w`$ unchanged.
+- **Positive derivative** ($`\frac{\partial J}{\partial w} > 0`$, right side of the bowl): Subtracting $`\alpha \cdot (\text{positive})`$ **decreases $`w`$**, moving left toward the bottom.
+- **Negative derivative** ($`\frac{\partial J}{\partial w} < 0`$, left side of the bowl): Subtracting $`\alpha \cdot (\text{negative})`$ **increases $`w`$**, moving right toward the bottom.
+- **Quiver Plots:** Gradient arrows point *away* from the minimum (steepest ascent), with arrow length showing magnitude. Subtracting the scaled gradient moves $`(w, b)`$ downhill to reduce cost.
+- **Already at a local minimum:** The tangent slope is $`0`$, so $`\frac{\partial J}{\partial w} = 0`$, giving $`w = w - \alpha \cdot 0 = w`$. Further iterations leave $`w`$ unchanged.
+
+#### Gradient Descent Trajectory on the Contour Plot
+![Gradient Descent Contour Trajectory](../images/03_contour_trajectory.png)
 
 ### The Learning Rate ($`\alpha`$)
 The **learning rate** $`\alpha`$ (a positive scalar) controls step size and dramatically affects whether Gradient Descent works efficiently—or at all.
@@ -247,6 +242,9 @@ The **learning rate** $`\alpha`$ (a positive scalar) controls step size and dram
 | **Well-chosen** (e.g., $`\alpha = 1.0 \times 10^{-2}`$) | Monotonic, steady descent | Cost drops rapidly at first, then slows smoothly near the minimum |
 | **Too large** (e.g., $`\alpha = 8.0 \times 10^{-1}`$) | Overshoots the minimum | Parameters oscillate wildly between $`+`$ and $`-`$, derivative flips sign every step, cost **increases** (diverges) |
 
+#### Learning Rate Behavior: Too Small vs. Well-Chosen vs. Diverging
+![Learning Rate Comparison](../images/04_learning_rate_comparison.png)
+
 #### Why a Fixed Learning Rate Still Converges
 Even with $`\alpha`$ held constant, Gradient Descent **automatically takes smaller steps** as it nears the bottom of the bowl. Because the cost surface flattens near the minimum, the magnitude of the partial derivatives (`dj_dw`, `dj_db`) shrinks naturally toward zero, causing each update step $`\alpha \cdot \frac{\partial J}{\partial w}`$ to become progressively smaller.
 
@@ -254,21 +252,24 @@ Even with $`\alpha`$ held constant, Gradient Descent **automatically takes small
 The algorithm implemented in Week 1 is formally called **Batch Gradient Descent** because each single update step evaluates the **entire batch** of all $`m`$ training examples ($`\sum_{i=1}^{m}`$) rather than a smaller subset (this concept also inspired DeepLearning.AI's newsletter, *The Batch*). Other variants used in large-scale ML examine smaller subsets of data per step.
 
 ### Diagnosing Convergence with Cost vs. Iterations Plots
-* Plotting **Cost $`J(w,b)`$ vs. Iterations** is the primary diagnostic tool during training.
-* In a healthy run, cost should **decrease on every iteration** (rapidly at first, then tapering off).
-* Because the initial drop is far steeper than the final fine-tuning phase, it is helpful to plot the **initial descent** and **final descent** on separate axis scales.
+- Plotting **Cost $`J(w,b)`$ vs. Iterations** is the primary diagnostic tool during training.
+- In a healthy run, cost should **decrease on every iteration** (rapidly at first, then tapering off).
+- Because the initial drop is far steeper than the final fine-tuning phase, it is helpful to plot the **initial descent** and **final descent** on separate axis scales.
+
+#### Cost Convergence Across Iterations
+![Cost vs Iterations Convergence](../images/02_cost_convergence.png)
 
 ---
 
 ## 6. Jupyter Notebooks and Python Implementations
 
 The course uses **Jupyter Notebook** in the browser—the industry-standard environment used daily by data scientists and ML engineers. Every notebook consists of two cell types:
-* **Markdown Cells:** Editable documentation/formatted text explaining the workflow
-* **Code Cells:** Executable Python code blocks
+- **Markdown Cells:** Editable documentation/formatted text explaining the workflow
+- **Code Cells:** Executable Python code blocks
 
 ### Naming Conventions in Course Code
-* `x_train`, `y_train`: 1D NumPy arrays (`ndarray` of shape `(m,)`) storing features and targets.
-* `dj_dw`, `dj_db`: Partial derivatives $`\frac{\partial J(w,b)}{\partial w}`$ and $`\frac{\partial J(w,b)}{\partial b}`$ (where `w.r.t.` stands for *With Respect To*).
+- `x_train`, `y_train`: 1D NumPy arrays (`ndarray` of shape `(m,)`) storing features and targets.
+- `dj_dw`, `dj_db`: Partial derivatives $`\frac{\partial J(w,b)}{\partial w}`$ and $`\frac{\partial J(w,b)}{\partial b}`$ (where `w.r.t.` stands for *With Respect To*).
 
 ### Complete Week 1 Linear Regression Implementation (From Optional Labs)
 
@@ -402,11 +403,11 @@ print(f"2000 sqft house prediction: {w_final * 2.0 + b_final:0.1f} Thousand doll
 ## 8. Study Workflow and Week 2 Preview
 
 ### Week 1 Study Checklist
-* **Optional Labs:** Ungraded notebooks designed to be read and executed cell-by-cell from top to bottom to build intuition for model representation, cost function 3D/contour visualizations, and gradient descent mechanics
-* **Practice Quizzes:** Concept checks that can be retaken as many times as needed to solidify understanding
+- **Optional Labs:** Ungraded notebooks designed to be read and executed cell-by-cell from top to bottom to build intuition for model representation, cost function 3D/contour visualizations, and gradient descent mechanics
+- **Practice Quizzes:** Concept checks that can be retaken as many times as needed to solidify understanding
 
 ### Coming Up in Week 2
-* **Practice Labs:** Hands-on coding assignments where you write ML implementations yourself
-* **Multiple Linear Regression:** Expanding linear regression from one feature to many features simultaneously
-* **Nonlinear Curves:** Adapting linear regression to fit polynomial and nonlinear relationships
-* **Practical Tips:** Real-world engineering techniques to make linear regression converge faster and perform reliably in practice
+- **Practice Labs:** Hands-on coding assignments where you write ML implementations yourself
+- **Multiple Linear Regression:** Expanding linear regression from one feature to many features simultaneously
+- **Nonlinear Curves:** Adapting linear regression to fit polynomial and nonlinear relationships
+- **Practical Tips:** Real-world engineering techniques to make linear regression converge faster and perform reliably in practice
