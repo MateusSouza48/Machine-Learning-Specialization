@@ -376,4 +376,23 @@ print(f"Predicted price: ${pred * 1000:,.0f}")
 | Concept | Formula |
 | :--- | :--- |
 | **Multiple Linear Model** | $`f_{\mathbf{w}, b}(\mathbf{x}) = \mathbf{w} \cdot \mathbf{x} + b = \sum_{j=1}^{n} w_j x_j + b`$ |
-| **Cost Function (MSE)** | $`J(\mathbf{w}, b) = \frac{1}{2m} \sum_{i=1}^{m} \left(\mathbf{w} \cdot \mathbf{x}^{(i)} + b - y^{(i)}\right
+| **Cost Function (MSE)** | $`J(\mathbf{w}, b) = \frac{1}{2m} \sum_{i=1}^{m} \left(\mathbf{w} \cdot \mathbf{x}^{(i)} + b - y^{(i)}\right)^2`$ |
+| **Gradient w.r.t. $`w_j`$** | $`\frac{\partial J(\mathbf{w}, b)}{\partial w_j} = \frac{1}{m} \sum_{i=1}^{m} \left(f_{\mathbf{w}, b}(\mathbf{x}^{(i)}) - y^{(i)}\right) x_j^{(i)}`$ |
+| **Gradient w.r.t. $`b`$** | $`\frac{\partial J(\mathbf{w}, b)}{\partial b} = \frac{1}{m} \sum_{i=1}^{m} \left(f_{\mathbf{w}, b}(\mathbf{x}^{(i)}) - y^{(i)}\right)`$ |
+| **Vectorized Weight Update** | $`\mathbf{w} \leftarrow \mathbf{w} - \alpha \nabla_{\mathbf{w}} J(\mathbf{w}, b), \quad b \leftarrow b - \alpha \frac{\partial J}{\partial b}`$ |
+| **Max Scaling** | $`x_j \leftarrow \frac{x_j}{\max(x_j)}`$ |
+| **Mean Normalization** | $`x_j \leftarrow \frac{x_j - \mu_j}{\max(x_j) - \min(x_j)}`$ |
+| **Z-Score Normalization** | $`x_j \leftarrow \frac{x_j - \mu_j}{\sigma_j}`$ |
+| **Polynomial Model Example** | $`f_{\mathbf{w}, b}(x) = w_1 x + w_2 x^2 + w_3 x^3 + b`$ |
+
+---
+
+## 10. Practice Lab Recap & Week 3 Preview
+
+### Week 2 Practice Lab Concept (Restaurant Franchise Expansion)
+Week 2 introduced the first hands-on graded **Practice Lab**, applying Batch Gradient Descent end-to-end on a 97-city dataset ($`m = 97`$) mapping **city population** (in 10,000s) to **average monthly restaurant profits** (in $10,000s) to evaluate candidate cities for opening a new franchise outlet. *(Per academic integrity guidelines, graded lab solutions are not published in this repository.)*
+
+### Coming Up in Week 3
+- **Classification Problems:** Why linear regression falls short when predicting discrete categories (0 or 1).
+- **Logistic Regression:** Introducing the sigmoid function, probability interpretation, and decision boundaries.
+- **Overfitting & Regularization:** Diagnosing high bias vs. high variance and keeping complex polynomial/linear models from memorizing noise.
