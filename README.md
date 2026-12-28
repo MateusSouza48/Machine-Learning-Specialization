@@ -11,8 +11,8 @@ This repository focuses on building a strong intuition for core ML algorithms, m
 ### Course 1: Supervised Machine Learning — Regression and Classification
 - [x] **[Week 1: Introduction to Machine Learning & Linear Regression](./course-01-supervised-ml/week-01-regression-intro/README.md)**
   - Supervised vs. Unsupervised Learning, Linear Regression with One Variable, Squared Error Cost Function, Batch Gradient Descent, Learning Rate Diagnostics.
-- [ ] **Week 2: Regression with Multiple Input Variables**
-  - Multiple Linear Regression, Vectorization, Feature Scaling, Polynomial Regression.
+- [x] **[Week 2: Regression with Multiple Input Variables](./course-01-supervised-ml/week-02-multiple-regression/README.md)**
+  - Multiple Linear Regression, Vectorization & NumPy, Feature Scaling (Z-Score), Convergence Diagnostics, Feature Engineering, Polynomial Regression, Scikit-Learn.
 - [ ] **Week 3: Classification**
   - Logistic Regression, Decision Boundaries, Cost Function for Logistic Regression, Overfitting & Regularization.
 
