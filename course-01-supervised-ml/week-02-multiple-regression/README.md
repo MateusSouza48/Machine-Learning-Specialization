@@ -10,7 +10,7 @@
 5. [Checking Convergence & Choosing the Learning Rate](#5-checking-convergence--choosing-the-learning-rate)
 6. [Feature Engineering & Polynomial Regression](#6-feature-engineering--polynomial-regression)
 7. [Production Workflow with Scikit-Learn](#7-production-workflow-with-scikit-learn)
-8. [Complete Python Implementations](#8-complete-python-implementations)
+8. [Complete Python Implementation](#8-complete-python-implementation)
 9. [Formula Cheat Sheet](#9-formula-cheat-sheet)
 10. [Practice Lab Recap & Week 3 Preview](#10-practice-lab-recap--week-3-preview)
 
